@@ -1,0 +1,36 @@
+D&D MATERIAL 0.4 — PAQUETE PARA PUBLICAR DESDE IPHONE
+
+CONTENIDO
+- index.html: aplicación
+- manifest.webmanifest: configuración de instalación PWA
+- sw.js: caché para abrir recursos sin conexión tras la primera visita
+- icon-192.png e icon-512.png: iconos
+- .nojekyll: evita procesamiento Jekyll de GitHub Pages
+
+PUBLICAR CON GITHUB PAGES DESDE IPHONE
+1. En Safari abre https://github.com y crea/inicia sesión en tu cuenta.
+2. Crea un repositorio nuevo llamado dd-material.
+3. Para usar GitHub Pages gratis, el repositorio debe ser público. IMPORTANTE: el código de la aplicación será visible en internet. Los proyectos y precios que guardes en la aplicación permanecen en el almacenamiento local de tu iPhone y no se suben al repositorio.
+4. Abre el repositorio y elige Add file > Upload files.
+5. En la app Archivos del iPhone, descomprime el ZIP. Entra a la carpeta dd_material_publicar y selecciona los archivos del paquete. Sube los archivos directamente a la raíz del repositorio, no dentro de una carpeta adicional.
+6. Pulsa Commit changes.
+7. En el repositorio abre Settings > Pages.
+8. En Build and deployment, en Source elige Deploy from a branch.
+9. En Branch elige main y carpeta /(root). Pulsa Save.
+10. Espera a que GitHub Pages publique el sitio. En Settings > Pages aparecerá Visit site. La dirección será parecida a https://TU-USUARIO.github.io/dd-material/.
+
+INSTALAR EN LA PANTALLA DE INICIO
+1. En el iPhone abre la dirección publicada con Safari (no desde un navegador integrado en otra app).
+2. Pulsa Compartir.
+3. Elige Agregar a pantalla de inicio.
+4. Si aparece la opción Abrir como app, actívala y pulsa Agregar.
+5. Abre D&D MATERIAL desde el nuevo icono y deja que cargue una vez con internet. Después se almacenarán los recursos para el modo sin conexión.
+
+PRIVACIDAD Y RESPALDO
+- GitHub Pages publica la página en una dirección accesible por internet; no es una app protegida por contraseña.
+- Los datos de los proyectos se guardan localmente en el navegador/perfil del iPhone. No se sincronizan automáticamente.
+- Usa Mis proyectos > Exportar respaldo (JSON) periódicamente y guarda el archivo en Archivos/iCloud Drive.
+- No borres los datos de Safari asociados al sitio si quieres conservar los proyectos locales.
+
+NOTA TÉCNICA
+La cuantificación es orientativa. Valida modulación, orientación, empalmes, anclajes, calibres, cargas y recomendaciones del fabricante en cada obra. El cálculo de placas es por superficie y desperdicio, no optimiza el despiece. El cálculo de tornillos usa la tasa editable por m².
